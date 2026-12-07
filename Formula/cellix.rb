@@ -1,28 +1,28 @@
 class Cellix < Formula
   desc "AI companion IDE inside your coding agent"
   homepage "https://github.com/quill-27f/cellix"
-  version "0.28.1"
+  version "0.29.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/quill-27f/cellix/releases/download/v0.28.1/cellix-aarch64-apple-darwin.tar.gz"
-      sha256 "148fd47d87d8e31805b99bf227644ec646bfce5f88be7dac18e9ac4fef5a38e0"
+      url "https://github.com/quill-27f/cellix/releases/download/v0.29.0/cellix-aarch64-apple-darwin.tar.gz"
+      sha256 "2f3307ba60ee7ce38a610b48199d907ac8dd2891334a93219e462f97b4960cbf"
     end
     on_intel do
-      url "https://github.com/quill-27f/cellix/releases/download/v0.28.1/cellix-x86_64-apple-darwin.tar.gz"
-      sha256 "fa4c858fec7aee53740c3a40798c92ccbf78a62bf8940b1cc9500b11e3af88db"
+      url "https://github.com/quill-27f/cellix/releases/download/v0.29.0/cellix-x86_64-apple-darwin.tar.gz"
+      sha256 "6d79a71ca9ea7063dbc122f4a8f8572d98746e818dbbb853175d1da0c1b42146"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/quill-27f/cellix/releases/download/v0.28.1/cellix-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "0b012b39ec1d85d71b16c3564bc02f0e3bcf8b369ad927e6deb462e04fb2bb7e"
+      url "https://github.com/quill-27f/cellix/releases/download/v0.29.0/cellix-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "ed49d6ed1482df7cf173b27121f81b2a646573c2de2ee84b1cae9980670c36fd"
     end
     on_intel do
-      url "https://github.com/quill-27f/cellix/releases/download/v0.28.1/cellix-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "62682a9eb4254612dbb1710b6e5a22f0ca197d931bd26173eeddf0f5fc6568b3"
+      url "https://github.com/quill-27f/cellix/releases/download/v0.29.0/cellix-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "bee4d92b8e7eb6d20a11f55aba254c64209e2d5111c275075cc69666abe34529"
     end
   end
 
