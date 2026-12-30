@@ -1,9 +1,9 @@
 cask "cellix-desktop" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.41.8"
-  sha256 arm:   "9f9838adbe8778b7ced7cdb33166fe1574f6acaafce224184550b9bad55a9567",
-         intel: "3478691f285e925660537d5576910e7cf4bc7632cfc8a7d74091c6533f0f48c9"
+  version "0.41.9"
+  sha256 arm:   "bb184d1a64bb93134cf76c35dce03a096f33eb5a9ea56629bae1044bc83a399f",
+         intel: "62a96a6acd3a96d26b0871f007b0d8600eca741d683e7ad535efe6f1c2dd1638"
 
   url "https://github.com/quill-27f/cellix/releases/download/v#{version}/cellix-desktop-#{arch}-apple-darwin.zip"
   name "Cellix Desktop"
